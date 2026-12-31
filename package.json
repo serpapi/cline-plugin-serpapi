@@ -1,0 +1,44 @@
+{
+	"name": "serpapi-web-search",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"description": "SerpApi web search for Cline.",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/serpapi/cline-plugin-serpapi.git"
+	},
+	"exports": {
+		".": "./index.ts"
+	},
+	"cline": {
+		"plugins": [
+			{
+				"paths": [
+					"./index.ts"
+				],
+				"capabilities": [
+					"tools"
+				]
+			}
+		]
+	},
+	"scripts": {
+		"check": "tsc",
+		"test": "node --test test/*.test.ts"
+	},
+	"peerDependencies": {
+		"@cline/core": "*"
+	},
+	"peerDependenciesMeta": {
+		"@cline/core": {
+			"optional": true
+		}
+	},
+	"devDependencies": {
+		"@cline/core": "^0.2.3",
+		"@types/node": "^22.19.19",
+		"typescript": "^5.9.3"
+	}
+}
